@@ -4,7 +4,7 @@ This is a **beta version** of the OneBanking app.
 
 If you would like to **delete your account and all associated data**, please follow these steps:
 
-1. Send an email to **support@onebanking.com** with the subject line: *“Account Deletion Request”*.
+1. Send an email to **hello@onebanking.app** with the subject line: *“Account Deletion Request”*.
 2. From the email address linked to your account, confirm your request.
 3. Our team will process the request within **30 days**.
 
